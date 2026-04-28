@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Fetch API praactical</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #babaed;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        #loading {
+            font-style: italic;
+            color: #666;
+        }
+        .error {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #ee8e8e;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        li h3 {
+            margin: 0 0 5px 0;
+            text-transform: capitalize;
+        }
+        li p {
+            margin: 0;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Posts from JSONPlaceholder</h1>
+    <div id="app">
+        <p id="loading">time taking...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
